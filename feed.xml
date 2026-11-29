@@ -4,186 +4,186 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/semuaartikel49/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 15:17:38 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:47:17 -0000</lastBuildDate>
     
         <item>
-            <title>Distributed Training: Train BART/T5 for Summarization using 🤗 Transformers and Amazon SageMaker</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19850</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19850</guid>
+            <title>Breaking: How to train a fresh language model from scratch using Transformers and Tokenizers</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20345</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20345</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Breaking: Introducing 🤗 Accelerate</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19849</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19849</guid>
+            <title>Breaking: How to generate text: using different decoding methods for language generation with Transformers</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20344</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20344</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Scaling-up BERT Inference on CPU (Part 1)</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19848</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19848</guid>
+            <title>Breaking: The Reformer - Pushing the limits of language modeling</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20343</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20343</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Using &amp; Mixing Hugging Face Models with Gradio 2.0</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19847</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19847</guid>
+            <title>Breaking: Block Sparse Matrices for Smaller and Faster Language Models</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20342</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20342</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Few-shot learning in practice: GPT-Neo and the 🤗 Accelerated Inference API</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19846</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19846</guid>
+            <title>Transformer-based Encoder-Decoder Models</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20341</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20341</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Sentence Transformers in the Hugging Face Hub</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19845</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19845</guid>
+            <title>Hyperparameter Search with Transformers and Ray Tune</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20340</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20340</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Industry News: Deploy Hugging Face models easily with Amazon SageMaker</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19844</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19844</guid>
+            <title>Porting fairseq wmt19 translation system to transformers</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20339</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20339</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Welcome spaCy to the Hugging Face Hub</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19843</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19843</guid>
+            <title>Leveraging Pre-trained Language Model Checkpoints for Encoder-Decoder Models</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20338</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20338</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Deep Learning over the Internet: Training Language Models Collaboratively</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19842</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19842</guid>
+            <title>How we sped up transformer inference 100x for 🤗 API customers</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20337</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20337</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Industry News: Introducing Optimum: The Optimization Toolkit for Transformers at Scale</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19841</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19841</guid>
+            <title>Fit More and Train Faster With ZeRO via DeepSpeed and FairScale</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20336</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20336</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Hugging Face and Graphcore partner for IPU-optimized Transformers</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19840</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19840</guid>
+            <title>Faster TensorFlow models in Hugging Face Transformers</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20335</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20335</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Summer at Hugging Face</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19839</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19839</guid>
+            <title>Hugging Face on PyTorch / XLA TPUs</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20334</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20334</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Showcase Your Projects in Spaces using Gradio</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19838</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19838</guid>
+            <title>Latest Update: Retrieval Augmented Generation with Huggingface Transformers and Ray</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20333</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20333</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Hosting your Models and Datasets on Hugging Face Spaces using Streamlit</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19837</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19837</guid>
+            <title>Simple considerations for simple people building fancy neural networks</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20332</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20332</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Industry News: Fine tuning CLIP with Remote Sensing (Satellite) images and captions</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19836</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19836</guid>
+            <title>Hugging Face Reads, Feb. 2021 - Long-range Transformers</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20331</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20331</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>The Age of Machine Learning As Code Has Arrived</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19835</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19835</guid>
+            <title>Fine-Tune Wav2Vec2 for English ASR in Hugging Face with 🤗 Transformers</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20330</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20330</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Train a Sentence Embedding Model with 1B Training Pairs</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19834</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19834</guid>
+            <title>My Journey to a serverless transformers pipeline on Google Cloud</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20329</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20329</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Large Language Models: A New Moore's Law?</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19833</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19833</guid>
+            <title>The Partnership: Amazon SageMaker and Hugging Face</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20328</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20328</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Course Launch Community Event</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19832</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19832</guid>
+            <title>Understanding BigBird's Block Sparse Attention</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20327</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20327</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Scaling up BERT-like model Inference on modern CPU  - Part 2</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19831</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19831</guid>
+            <title>Breaking: Deploy Embedding Models with Hugging Face Inference Endpoints</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20326</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20326</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Fine-Tune XLSR-Wav2Vec2 for low-resource ASR with 🤗 Transformers</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19830</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19830</guid>
+            <title>Tech Report: Interactively explore your Huggingface dataset with one line of code</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20325</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20325</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Accelerating PyTorch distributed fine-tuning with Intel technologies</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19829</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19829</guid>
+            <title>Personal Copilot: Train Your Own Coding Assistant</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20324</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20324</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Introducing the Data Measurements Tool: an Interactive Tool for Looking at Datasets</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19828</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19828</guid>
+            <title>Latest Update: Introducing Storage Regions on the HF Hub</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20323</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20323</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Getting Started with Hugging Face Transformers for IPUs with Optimum</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19827</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19827</guid>
+            <title>Comparing the Performance of LLMs: A Deep Dive into Roberta, Llama 2, and Mistral for Disaster Tweets Analysis with Lora</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20322</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20322</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Introducing Snowball Fight ☃️, our first ML-Agents environment</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19826</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19826</guid>
+            <title>Latest Update: Introducing Prodigy-HF: a direct integration with Hugging Face</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20321</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20321</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Latest Update: Training CodeParrot 🦜 from Scratch</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19825</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19825</guid>
+            <title>Make your llama generation time fly with AWS Inferentia2</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20320</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20320</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Latest Update: Perceiver IO: a scalable, fully-attentional model that works on any modality</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19824</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19824</guid>
+            <title>SDXL in 4 steps with Latent Consistency LoRAs</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20319</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20319</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Tech Report: Gradio is joining Hugging Face!</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19823</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19823</guid>
+            <title>Open LLM Leaderboard: DROP deep dive</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20318</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20318</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Active Learning with AutoNLP and Prodigy</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19822</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19822</guid>
+            <title>Tech Report: Goodbye cold boot - how we made LoRA Inference 300% faster</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20317</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20317</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Deploy GPT-J 6B for inference using  Hugging Face Transformers and Amazon SageMaker</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-19821</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-19821</guid>
+            <title>Latest Update: Optimum-NVIDIA Unlocking blazingly fast LLM inference in just 1 line of code</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-20316</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-20316</guid>
             <description>Content not available. → Read original article...</description>
         </item>
 </channel>
