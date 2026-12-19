@@ -4,197 +4,192 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/semuaartikel49/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 22:16:46 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:25:41 -0000</lastBuildDate>
     
         <item>
-            <title>Major US retailers pull AI chatbot toys after troubling consumer tests</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38073</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38073</guid>
+            <title>5 years and 100Gb of offline web browsing</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38219</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38219</guid>
+            <description>Exactly 5 years ago, I implemented offline support to the AV-98, the original Gemini browser. It has been revealed that A few weeks later, after renaming the project "offpunk", I would experiment by adding support for http and try to parse html. I didn’t expect much but, against ...</description>
+        </item>
+        <item>
+            <title>A Cascaded Approach to Duplex Problems</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38218</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38218</guid>
+            <description>At Avartha, weâve been working on making LLM inference realtime. One application weâve been particularly interested in is conversational voice AI, where the latency of each underlying model has considerable bearing on the design of the system as a whole. The immediate benefit...</description>
+        </item>
+        <item>
+            <title>macOS securityd hands the System keychain master key to any process</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38217</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38217</guid>
+            <description>macOS 15.7.4 -&gt; macOS 27.3 beta 2 (26C5047e). A local process can obtain the System keychain master key from securityd through the legacy CSSM keychain API, calling CSSM_DeriveKey with cred = NULL. The call succeeds without a prompt, including for non-admin and sandboxed callers....</description>
+        </item>
+        <item>
+            <title>AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38216</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38216</guid>
+            <description>It has been revealed that last November, we introduced AnyLanguageModel on this blog:
+a drop-in replacement for Apple's Foundation Models framework
+that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
+but were...</description>
+        </item>
+        <item>
+            <title>Hugging Face ❤️ TorchTPU: TPUs, Natively</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38215</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38215</guid>
+            <description>If you ever tried to run PyTorch on a TPU, you probably ported your code to torch_xla, or you ended up having to learn JAX. With TorchTPU, a native PyTorch backend, TPU is now just another device. It opens up native support of TPU in the Hugging Face ecosystem. Transformers, Diff...</description>
+        </item>
+        <item>
+            <title>Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38214</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38214</guid>
+            <description>According to recent reports, many ML practitioners have some intuition about how to make models run fast, but fewer know how to analyze why a model is slow. In Part 1 of this series, you will learn how to systematically analyze inference performance and identify where the time is...</description>
+        </item>
+        <item>
+            <title>How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38213</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38213</guid>
+            <description>Models specialized for a domain or a task by fine-tuning general open-source models, such as Qwen and Gemma, inherit a vocabulary built for many domains and general applications. In an essay grader we run in production, that vocabulary split the text the model writes most into ma...</description>
+        </item>
+        <item>
+            <title>Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38212</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38212</guid>
+            <description>This is the follow up to our first blog post, The Agent Mentioned It Was Done. The Database Disagreed. ThinkingBox-Training is now available on GitHub. Recent findings suggest that we built ThinkingBox to evaluate an agent's work by comparing the final database state with the exp...</description>
+        </item>
+        <item>
+            <title>Latest Update: Does Your Model Run on AWS Trainium? Look It Up</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38211</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38211</guid>
+            <description>In a previous post, we introduced TorchNeuron, the native PyTorch backend for AWS Trainium (the torch-neuronx package). With it, Transformers runs its own modeling code on Trainium, as it does on any other device, so any Transformers model on the Hub may run. Which ones actually ...</description>
+        </item>
+        <item>
+            <title>What Was AlphaFold?</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38210</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38210</guid>
+            <description>Just over a month ago, Google revealed that, as part of an overall restructuring effort within their AI research subsidiary DeepMind, they would be splitting up the team responsible for the predictive protein-folding model AlphaFold. Some of the researchers had already left the c...</description>
+        </item>
+        <item>
+            <title>Build specialized multimodal models with LFM3</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38209</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38209</guid>
+            <description>It has been revealed that LFM3 is our new generation of Liquid Foundation Models (LFMs), built to be the starting point for specialized intelligence. It brings text, vision, audio, omni, and decision models onto one shared backbone, all in the 2B parameter range. This means you c...</description>
+        </item>
+        <item>
+            <title>Latest Update: Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38208</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38208</guid>
+            <description>Industry observers note that language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Say a customer calls your support line. First, you want to know what they noted (speech recognition). Then, ...</description>
+        </item>
+        <item>
+            <title>Welcome Le Chonk: Mistral Large 4 on Hugging Face</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38207</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38207</guid>
+            <description>Mistral Large 4 (aka Le Chonk) is a multimodal, multilingual, Mixture-of-Experts (MoE) model from Mistral. It takes text and images as input and generates text. It has about 1T total, 49B active parameter, and a context window of 1M tokens. The model is released in two official v...</description>
+        </item>
+        <item>
+            <title>Once a year, millions of marine worms rise from American Samoa's reefs</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38206</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38206</guid>
             <description>Comments. → Read original article...</description>
         </item>
         <item>
-            <title>Using Apple's foundation models in Wolfram Language sessions</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38072</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38072</guid>
-            <description>Using Apple's foundation models in Wolfram language sessions884×498 335 KB. Industry observers note that congratulations. The Editorial Board has selected this contribution for inclusion in Staff Picks. You are now recognized among our Featured Authors, and your profile bears the...</description>
+            <title>LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38205</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38205</guid>
+            <description>arXivLabs is a framework that allows collaborators to develop and share latest arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXi...</description>
         </item>
         <item>
-            <title>The path from code to assistive technology</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38071</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38071</guid>
-            <description>According to recent reports, when we imagine how our code goes from text in our editors to an experience on a user’s device, it can be easy to picture a straight line. The browser takes HTML, CSS, and JS and, through various calculations and paints, turns that into a user interfa...</description>
+            <title>Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38204</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38204</guid>
+            <description>An initiative bringing together universities, research organizations, industry, and the open science community to make publicly funded research easier to discover, reuse, and build upon. Today, we're announcing Project ProtoStar, an initiative to unlock the potential of publicly ...</description>
         </item>
         <item>
-            <title>Muse Glimmer 1.5</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38070</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38070</guid>
-            <description>Sources indicate that today, we’re introducing Muse Glimmer 1.5, a 30-billion-parameter dense multimodal language model that achieves best-in-class agentic and coding performance on a Mac or PC with a single consumer GPU. It’s the same efficient architecture as Muse Glimmer 1.0, ...</description>
+            <title>Solution for Noita's eye messages puzzle</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38203</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38203</guid>
+            <description>How to solve it · Seed calculation · Game code. The nine messages use the same 83-card deck. Six opening triangles give enough information to calculate the shuffle seed, 234899046, without trying seeds. The other three openings tell us how to round the random numbers. Sources ind...</description>
         </item>
         <item>
-            <title>Industry News: Ultra-Portable Data Center: Part Three</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38069</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38069</guid>
-            <description>It has been revealed that after two years of continuous use, I’m shrinking the UPDC even further and
-moving it from Raspberry Pi OS to Gentoo. This is a status patch on the
-Ultra-Portable Data Center. Recent findings suggest that back in 2019 I built my own portable, network-atta...</description>
+            <title>Industry News: I think City Wikis could make the internet kinda fun again</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38202</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38202</guid>
+            <description>18 December 2026 · cookmeplox (Jonathan Lee). Hear me out. What if there was something kinda like Wikipedia, but for all the little things in [Upcoming York City]? According to recent reports, you might be wondering what the heck would go on a “city wiki” that isn’t just on Wikip...</description>
         </item>
         <item>
-            <title>Trees Before Trees: A Natural History of Billions of Years of Plant Evolution</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38068</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38068</guid>
-            <description>In a recent development, what greater magic can there be than the signature trick of all leaf magicians when they extract a rare gas from the atmosphere and turn it into solid wood? Before the industrial revolution, leaves achieved this feat with a concentration of carbon dioxide...</description>
+            <title>Granite Switch 4.1.1 — Upgrade models like you update software</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38201</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38201</guid>
+            <description>Just over a week ago, we released Granite Switch 4.1, showing that our modular Switch architecture lets you configure a language model with specialized, cache-efficient adapters — adding new expertise on a single endpoint. Granite Switch 4.1.1 is a patch release. The version numb...</description>
         </item>
         <item>
-            <title>Tech Report: Contabo got pwned. How bad is it? They'd like to know too</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38067</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38067</guid>
-            <description>In a recent development, contabo is a small indie hosting company from Munich, with only 450,000 servers
-on four continents. In 2022, a majority of it was
-bought by KKR,
-a small indie private equity firm with only hundreds of billions of dollars. So let's not be too hard on them....</description>
+            <title>OpenWrt: Changes to the Security Support Policy</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38200</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38200</guid>
+            <description>The OpenWrt project is reducing the security support period for stable releases. Previous policy: Each major release was supported for at least one year, or six months after the next major release, whichever was later. Newly introduced policy: Each major release will be supported...</description>
         </item>
         <item>
-            <title>Breaking: Ask HN: Should HN have its own /meet page?</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38066</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38066</guid>
-            <description>With meet.hn trending again (https://news.ycombinator.com/item?id=50947153), I'd like to discuss adding /meet to HN itself again.When I reached out to dang back in September 2024, he said that he was "open to the idea long-term".This was crucial to me then and it's even more impo...</description>
+            <title>Transformers Model Integration Contracts</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38199</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38199</guid>
+            <description>In a recent development, on July 30, 2026, Transformers enabled PyTorch's scaled dot-product attention
+(SDPA) for T5. As a side effect, UMT5's decoder could attend to future tokens. During training, it could peek at the answer it was supposed to predict. Nothing crashed, and the ...</description>
         </item>
         <item>
-            <title>Breaking: Internet Friends</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38065</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38065</guid>
-            <description>This work is licensed under a
-Creative Commons Attribution-NonCommercial 2.5 License. This means you're free to copy and share these comics (but not to sell them). More details. → Read original article...</description>
+            <title>CWE-bench v2: More coverage, quality, and transparency</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38198</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38198</guid>
+            <description>Industry observers note that CWE-bench is designed to test the limits of frontier cyber capabilities. In our continued pursuit to push the horizon at Collinear AI, CWE-bench v2 opens up a public set of 100 tasks that anyone can run and evaluate their models on. The setup is the s...</description>
         </item>
         <item>
-            <title>Faster Monte Carlo with Rust's Algebraic Floats</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38064</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38064</guid>
-            <description>When I was working on game engines, we compiled different modules with the fast math flag for C,
-and kind of also prayed that it would not break anything else. This is the infamous -ffast-math. It applies as an all or nothing switch at the compiler level, so we had a lot less con...</description>
+            <title>Immich v4.0</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38197</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38197</guid>
+            <description>Release notes for v4.0.0 — passkeys, apprise notifications, FUTO Backups, HDR previews, and more! Sources indicate that at the end of the year, we're back with one last major version: v4.0.0! 🎉 Not only that, FUTO Backups has also entered its public beta, and you'll find it in Im...</description>
         </item>
         <item>
-            <title>Tech Report: Measuring benchmark optimization in speech recognition</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38063</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38063</guid>
-            <description>In a recent development, public voice AI benchmarks increasingly suggest that models are performing at human levels. Yet those scores don't always reflect how models work in the real-world. Since public benchmarks are open and widely used, models can also become optimized for the...</description>
+            <title>Breaking: Palette: teaching a small model to build decks in your design language</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38196</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38196</guid>
+            <description>According to recent reports, ask a frontier model for a slide deck and you'll get a good one. Ask for ten and they start to look alike: the same tasteful defaults, the same house style, a faint "AI-generated deck" look. That's fine until you want the deck to look like your templa...</description>
         </item>
         <item>
-            <title>Devine Lu Linvega - Computers in Amber | Øredev 2026</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38062</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38062</guid>
-            <description>Comments. Comments. → Read original article...</description>
+            <title>Dharma Field Extractor: Any Document In, Structured Fields in JSON Out</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38195</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38195</guid>
+            <description>A 2-billion-parameter model that extracts exactly the fields you ask for, from any document type, outperforming every frontier LLM we tested, at a fraction of the cost. In a recent development, in April, we released DharmaOCR-LITE, a model specialized for OCR across a wide range ...</description>
         </item>
         <item>
-            <title>Google Search now limits results if you arent signed in</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38061</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38061</guid>
-            <description>Google Search is no longer open to everyone, at least not in its entirety. As noticed by Search Engine Roundtable, Google Search recently started limiting search results when you aren't signed into a Google account. We've tried it ourselves by using a fresh browser that's never b...</description>
+            <title>MacBook Neo on sale: Score the MacBook Neo for $629 at Amazon ($70 off)</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38194</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38194</guid>
+            <description>Recent findings suggest that SAVE $70: As of Dec. 17, the MacBook Neo (A18 Pro, 8GB RAM, 256GB SSD) is on sale for $629 at Amazon, saving you $70 off its $699 list price. The MacBook Neo is among our favorite tech gifts of the year, and while Christmas is just over a week away, t...</description>
         </item>
         <item>
-            <title>Kraft Singles is selling a limited-edition heated seat cushion shaped like a slice of cheese: How to buy</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38060</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38060</guid>
-            <description>TL;DR: Starting Dec. 17, Kraft Singles is dropping limited-edition Bun Melter heated seat cushions for $15 at bunmelter.com. Kraft Singles is solving the age-old problem of cold bums. Sources indicate that starting Dec. 17, the brand is rolling out the Bun Melter. It's a square, ...</description>
+            <title>DAWG – Generating transformer layers from scratch (interactive paper)</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38193</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38193</guid>
+            <description>It has been revealed that read a sentence from left to right and you see a sequence of tokens. Follow one token through the transformer and you see a sequence of layers. Every layer reads and writes the same 1,024-feature residual stream, yet
+            neighboring layers in our...</description>
         </item>
         <item>
-            <title>How Hugging Face Inference Endpoints, Jobs, and Buckets Power Search on Papers with Code</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38059</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38059</guid>
-            <description>3 months ago, we started a revival of Papers with Code (see also the announcement tweet). Its goal is to make open AI research accessible and digestible, so that people can easily find the artifacts related to a paper, find state-of-the-art (SOTA) across the various domains of AI...</description>
+            <title>A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38192</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38192</guid>
+            <description>Two weeks ago, we opened up Phonon, our small text-to-speech model that runs on your own device. It needs no server and no network, and what you type stays with you. It has been revealed that we've been very happy with the reception so far. So here's the story of the launch: why ...</description>
         </item>
         <item>
-            <title>Tech Report: Ask HN: Intentional Typos on HN?</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38058</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38058</guid>
-            <description>Industry observers note that recently, I've come across typos where the first letter is missing, a doubling of the first letter, or a doubling of the second letter with the first letter missing. Which to me are odd spelling mistakes.Perhaps there are a non-trivial number of owner...</description>
+            <title>Computing an inverse modulo a power of two</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38191</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38191</guid>
+            <description>Problem: Compute the modular inverse of a number modulo a power of two. Industry observers note that discussion: Every odd integer has a multiplicative inverse modulo any power of two. While the above algorithm produces this inverse, it does so in a strange way. The typical algor...</description>
         </item>
         <item>
-            <title>Industry News: Amazon to host last-minute holiday sale: Super Saturday and Super Sunday</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38057</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38057</guid>
-            <description>Recent findings suggest that we're getting down to the wire when it comes to Christmas shopping, but procrastinators have one last shot at scoring a great deal this weekend. Surprise! Amazon has announced two last-minute savings events coming in hot. Not only will this be your la...</description>
-        </item>
-        <item>
-            <title>Best gifts for mom 2026: 60+ super thoughtful gift ideas that are as special as she is</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38056</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38056</guid>
-            <description>There's a lot of pressure when it comes to thinking up great gift ideas for your mom. She's done the hard wok of actually raising you, and it's time to throw some appreciation back her way. Part of our larger series dedicated to finding the best gifts for everyone, this list of g...</description>
-        </item>
-        <item>
-            <title>Wire It, Run It, Deploy It: AI Workflows in Gradio</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38055</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38055</guid>
-            <description>In a recent development, most interesting AI apps are pipelines. You generate an image, then cut out its background if you want to, or edit it into something latest. You write a script, then generate a voice for it, or swap the voice while keeping the script the same. We usually ...</description>
-        </item>
-        <item>
-            <title>Ask HN: What is the point of LICENCE in the AI age?</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38054</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38054</guid>
-            <description>From a society and legal standpoint, why should anyone respect any licence any more? The fact is that all current AI models are, at some very real level, a compression loophole for stealing copyrighted work.We should acknowledge this and simply require all commercialized AI model...</description>
-        </item>
-        <item>
-            <title>Industry News: Best gifts for your wife: 33 unique ideas for your leading lady</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38053</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38053</guid>
-            <description>Whether it's a romantic gift for Valentine's Day, a Hannukkah or Christmas gift she's been coveting for months, or a birthday or anniversary gift that she instantly dubs "the best present I've ever received," there is one thing that all these great gifts share in common: They cam...</description>
-        </item>
-        <item>
-            <title>Advancing CATALINK: A verifiable, secure crisis communications system</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38052</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38052</guid>
-            <description>It has been revealed that what will it take to actually build a secure, trusted crisis communications system like CATALINK? IST partnered with Tweede Golf to create a proof of concept, considering user interface elements, cryptographic requirements, network protocols, and the ope...</description>
-        </item>
-        <item>
-            <title>Quantization-Aware Healing: a compressed, 4-bit model that outperforms its full-precision original</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38051</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38051</guid>
-            <description>Making a large language model smaller almost always comes with a cost. The now-standard recipe for efficient deployment is to compress the architecture first, cutting the parameter count by removing layers, heads, or neurons, and then quantize the remaining weights down to 4 bits...</description>
-        </item>
-        <item>
-            <title>PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38050</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38050</guid>
-            <description>Revision 23:25 GMT+3: I've made a video, added PoC
-12, and added a section on OpenWrt. Five hours ago, at 1:48 pm (GMT+3), GL.iNet
-published firmware 4.11.5 with fixes for some of the concerns in SAEnguine, last week's article about
-Mediatek's proprietary Wifi driver (mt_wifi). M...</description>
-        </item>
-        <item>
-            <title>Breaking: The 19 best last-minute tech deals on Amazon that will still arrive in time for Christmas</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38049</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38049</guid>
-            <description>According to recent reports, it's not too late to get your Yuletide ducks in a row. Holiday tech deals are still plentiful after the hubbub of Cyber Weekend, and many products will arrive in time for Christmas. Just don't wait too much longer: Shipping deadlines are fast approach...</description>
-        </item>
-        <item>
-            <title>Granite 4.2 LLMs: How They're Built</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38048</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38048</guid>
-            <description>A technical walkthrough of how we built the Granite 4.2 reasoning model family. It has been revealed that TL;DR: Granite 4.2 is our first family of dense, decoder-only reasoning LLMs, released in three sizes: 3B, 8B, and 30B. These  models are post-trained from Granite-4.1 base m...</description>
-        </item>
-        <item>
-            <title>50+ gift ideas that gamers would actually want as gifts</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38047</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38047</guid>
-            <description>In a recent development, shopping for gifts for gamers is a double-edged Master Sword. On the one hand, there are so many cool games, consoles, and accessories to choose from. But that's also the tricky part: There is so much gaming-related merchandise to choose from, to the poin...</description>
-        </item>
-        <item>
-            <title>Industry News: Wolters Kluwer Completes Acquisition of Legal AI Startup Zeno</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38046</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38046</guid>
-            <description>Recent findings suggest that wolters Kluwer has completed its acquisition of Zeno, a Rotterdam-based legal AI startup, in a transaction worth up to €30 million. The deal adds a legal research and reasoning business that Wolters Kluwer states serves more than 200 law firms in the ...</description>
-        </item>
-        <item>
-            <title>Latest Update: Training and Finetuning Multi-Vector Embedding Models with Sentence Transformers</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38045</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38045</guid>
-            <description>It has been revealed that sentence Transformers is a Python library for using and training embedding and reranker models for a wide range of applications, such as retrieval augmented generation, semantic search, semantic textual similarity, and more. Its v6.0 update introduces a ...</description>
-        </item>
-        <item>
-            <title>The Third Parent trailer teases a nightmarish home invasion</title>
-            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38044</link>
-            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38044</guid>
-            <description>2026 has been a massive year for internet horrors being brought to the big screen (see Backrooms), and the trend looks set to continue with David Michaels' The Third Parent — a home invasion horror based on Elias Witherow's viral series posted on Reddit's r/NoSleep sub. The trail...</description>
+            <title>Industry News: Magic: The Gatherings Star Trek Bundle is close to its lowest-ever Amazon price — save $20 with last-minute deal</title>
+            <link>https://railfansday.github.io/semuaartikel49/index.html#artikel-38190</link>
+            <guid>https://railfansday.github.io/semuaartikel49/index.html#artikel-38190</guid>
+            <description>TL;DR: The Magic: The Gathering Star Trek Bundle is on sale for $49.98 at Amazon, down from its $69.99 list price and just 3 cents shy of its all-time low. If you missed out on preordering Magic: The Gathering’s Star Trek Bundle, you can actually get the nine-pack collection of t...</description>
         </item>
 </channel>
 </rss>
